@@ -1,0 +1,15 @@
+[package]
+name = "ztvm-gui"
+version.workspace = true
+edition.workspace = true
+description = "智特 VM 图形界面"
+
+[dependencies]
+ztvm-core = { path = "../ztvm-core" }
+eframe = { version = "0.29.1", default-features = false, features = [
+    "default_fonts",
+    "glow",
+] }
+egui = "0.29.1"
+rfd = "0.14"
+sysinfo = "0.28"
